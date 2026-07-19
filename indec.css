@@ -1,0 +1,17 @@
+.b {
+    height: 200px;
+    width: 600px;
+    background-color: yellow;
+     display: flex;
+     flex-direction: row-reverse;
+}
+
+.b1 {
+    height: 100px;
+    width: 100px;
+    background-color: blue;
+    margin: 4px;
+    color: white;  
+    text-align: center;
+   
+}
